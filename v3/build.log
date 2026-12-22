@@ -1,0 +1,2090 @@
+DISTRIBUTING 1169
+TESTING 2340
+PROCESSING 3528
+Exporting 5402
+INFO Draco mesh compression is available, use library at C:\Users\jethr\AppData\Local\Temp\mpsenv\Lib\site-packages\bpy\4.4\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+15:01:48 | INFO: Starting glTF 2.0 export
+15:01:50 | INFO: Extracting primitive: Print032
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print042
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print059
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print003
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print033
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print012
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print047
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print013
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print014
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print015
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print016
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print017
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print053
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print067
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print055
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print056
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print069
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print057
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print004
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print034
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print043
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print022
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print058
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print054
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print066
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print005
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print035
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print006
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print036
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print044
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print007
+15:01:50 | INFO: Primitives created: 1
+15:01:50 | INFO: Extracting primitive: Print037
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print008
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print038
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print045
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print009
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print039
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print010
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print040
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print046
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print011
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print041
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Adjuster
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Air port
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Angle bracket
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Print068
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: B4 bracket
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Back disk
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Back gasket
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Backplane upper lip
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Banana socket
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Banana socket.001
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Bezel
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Bezel.001
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Bolt
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Boss
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Boss edge
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Bowl
+15:01:51 | INFO: Primitives created: 1
+15:01:51 | INFO: Extracting primitive: Cabinet back
+15:01:51 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Cable flag
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Cable gland
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Cable nut
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.001
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.002
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.003
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.004
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.005
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.006
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.007
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.008
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.009
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.010
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.011
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.012
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.013
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.014
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.015
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.016
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.017
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.018
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.019
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.020
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.021
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.022
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.023
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.024
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.025
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.026
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.027
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.028
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.029
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.030
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.031
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.032
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.033
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.034
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.035
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.036
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.037
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.038
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.039
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.040
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.041
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.042
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.043
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.044
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.045
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.046
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.047
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.048
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.049
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.050
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.051
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.052
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.053
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.054
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.055
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.056
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.057
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.058
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.059
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.060
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.061
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.062
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.063
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.065
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.066
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.067
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.068
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.069
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.070
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.071
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.072
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.073
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.074
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.075
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.076
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.077
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.078
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.079
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.080
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.081
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.082
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.083
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.084
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.085
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.086
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.087
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.088
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.089
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.090
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.091
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.092
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.093
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.094
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.095
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.096
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.097
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.098
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.099
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.100
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.101
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.102
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.103
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.335
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.336
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.337
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.338
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.339
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.340
+15:01:52 | INFO: Primitives created: 1
+15:01:52 | INFO: Extracting primitive: Line.342
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.343
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.344
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.345
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.346
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.387
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.388
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.389
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.390
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.391
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.392
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.393
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.394
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.395
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.396
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.397
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.419
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.420
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.421
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.422
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.423
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.424
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.425
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Line.426
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Cam switch
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Cap rib
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Channel wall
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Clamp
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Clamp shield
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Clamp.001
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Clip
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Console
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Contact
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Cover
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: CPV inlet
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: CPV10
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Cylinder
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Cylinder end
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: D-sub post
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Print102
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: DIN rail
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: DIN socket
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Print000
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.001
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.002
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.003
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.004
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.005
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.006
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.007
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.008
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.013
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Drive.014
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: DSNU 8
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: DSR 16
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: DSR base
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: DSR bracket
+15:01:53 | INFO: Primitives created: 1
+15:01:53 | INFO: Extracting primitive: Edge lip
+15:01:53 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Edge lip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Edge lip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Edge lip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Edge lip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Edge lip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Enclosure
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: End switch
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Equipment panel
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Face
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Faceplate
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Feed shoe
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Piston rod
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Feed collar
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Feed through
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Ferrule
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Print001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Festo lab panel
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Fibre sensor
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Finger
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: FRL
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: FRL foot
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Front edge
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: FX3U installed front
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Gauge
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Gland shadow
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Graduation
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Graduation.001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Grip band
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Grommet
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Harness clip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Header
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Hex
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Union
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: I/O pin
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Indicator
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Indicator.001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Input strip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Interface trim
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: IO status
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: IO status.001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Jack lip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Jack lip.001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Key
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Key bow
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Knob rib
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Knurl
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Knurl.001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Legend
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Lens
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Limit
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Lock
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Lock nut
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Lower tray
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: M6
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Magazine base
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Manual override
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Membrane
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Membrane.001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Membrane.002
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Membrane.003
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Microswitch plate
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Neck
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Nut.001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Opening
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Optical sensor
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Output strip
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Override
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Print030
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Print031
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head.001
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head.002
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head.003
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head.004
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head.005
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head.006
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head.008
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pan head.009
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Panel rail
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Panel seam
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: PE
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pitch ridge
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pivot
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | WARNING: Mesh FX3U-32M Mitsubishi STEP is not valid, and may be exported wrongly
+15:01:54 | INFO: Extracting primitive: FX3U-32M Mitsubishi STEP
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Plug
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Plug.002
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Plunger
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Pneumatic marker
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Port
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Port collet
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Profile core
+15:01:54 | INFO: Primitives created: 1
+15:01:54 | INFO: Extracting primitive: Profile plate
+15:01:54 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Profile plate
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Profile plate
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: PSU
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: PSU face
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Push collar
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Push fit
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Push fit.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print077
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print076
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print075
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print074
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print073
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print072
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print071
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print070
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Ready
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print019
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.002
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.003
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.004
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.005
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.006
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.007
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.008
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.009
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.010
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.011
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Scuff.012
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Selector
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Set pressure
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Shelf stop
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Shutoff
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Side channel
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Side panel
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Signal pin
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Slide
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Slide switch
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Slit
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Slot nut
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Socket
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Socket shell
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Socket.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Socket.002
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Socket.003
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Spindle
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Stop mount
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Stop screw
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Strain relief
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Switch
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: T slot
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: T slot
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: T slot
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: T slot
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Terminal
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Terminal cage
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Terminal comb
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Thread
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Top hat rail
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Adapter
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Stem
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Vacuum cup
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Vacuum cup.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Vacuum cup.002
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Drive.009
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Pan head.007
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Transfer link
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.341
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Transparent magazine
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Trunking
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.064
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Tube rim
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Tube tie
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print065
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Vacuum generator
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Valve end
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Valve legend
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Valve slice
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Valve tab
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Vent.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Washer
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.002
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.003
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.004
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.005
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.006
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.007
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.008
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.009
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.010
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.011
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.012
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.013
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.014
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wear.015
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wheel
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wheel hub
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wire clamp
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wire end
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wire end.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wire insert
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wire marker
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wire marker.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Wireway
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Witness
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Base
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Outer wall
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Recess
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Web
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Base.002
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Outer wall.002
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Recess.002
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Web.002
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Base.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Outer wall.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Recess.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Web.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print023
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print024
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print025
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print026
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print027
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print028
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: XMA2
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: XMA2 rim
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: XMA2 rim.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print029
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print078
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print079
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Print080
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Yoke
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Air channel
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Air jet
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Bed
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Lip
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Anchor
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Bracket
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Bridge
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Bumper
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Cable saddle
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.104
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.105
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.106
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.107
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.108
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.109
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.110
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.111
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.112
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.113
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.114
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.115
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.116
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.117
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.118
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.119
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.120
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.121
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.122
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.123
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.124
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.125
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.126
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.127
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.128
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.129
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.130
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.131
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.132
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.133
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.134
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.135
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.136
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.137
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.138
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.139
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.140
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.141
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.142
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.143
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.144
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.145
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.146
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.147
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.148
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.149
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.150
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.151
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.152
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.153
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.154
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.155
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.156
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.157
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.158
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.159
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.160
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.161
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.162
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.163
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.164
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.165
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.166
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.167
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.169
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.170
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.171
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.172
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.173
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.174
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.175
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.176
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.177
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.178
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.179
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.180
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.181
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.182
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.183
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.184
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.185
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.186
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.187
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.188
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.189
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.190
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.191
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.192
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.193
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.194
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.195
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.196
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.197
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.198
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.199
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.200
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.201
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.202
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.203
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.204
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.205
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.206
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.207
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.349
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.350
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.351
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.352
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.353
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.354
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.355
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.356
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.357
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.358
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.359
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.361
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.362
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.363
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.364
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.365
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.366
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.367
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.368
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.369
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.370
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.371
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.372
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.373
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.398
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.399
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.400
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.401
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.402
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.403
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.404
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.405
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.406
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.407
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.408
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.430
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Line.431
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Chain base
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Chain plate
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Channel
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Channel.001
+15:01:55 | INFO: Primitives created: 1
+15:01:55 | INFO: Extracting primitive: Channel.002
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Channel.003
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Chute standoff
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Chute standoff.001
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Controller
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Edge lip
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Edge lip
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Edge lip
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Edge lip
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Edge lip
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Link
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Paddle
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Riser
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Runner
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Eject rail support
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Eject rail tie
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: End gland
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Probe
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Tip
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print049
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Flange
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Foot
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Guide nut
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Guide shaft
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Guide tie
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Hinge
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Back stop
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Bushing
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Carriage
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Ear
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Retainer
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Rodless shuttle
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Traverse
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Yoke plate
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Lift cylinder
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Measuring bracket
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Measuring sensor
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Mounting foot
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Nut
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Plug.001
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Pneumatic block
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Profile
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Profile core
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Profile plate
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Profile plate
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Profile.001
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Recognition
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Reed switch
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Bed.001
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Lip.001
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Stop
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Rivet
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Saddle
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.013
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.014
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.015
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.016
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.017
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.018
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.019
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.020
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.021
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.022
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.023
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.024
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Scuff.025
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Sensor flag
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Sensor foot
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Shoulder
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Shoulder.001
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Shoulder.002
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Shoulder.003
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Side bracket
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Slide actuator
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Stop angle
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Switch detail
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: T slot
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: T slot
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: T slot
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Terminal strip
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print048
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Top bridge
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.168
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.347
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.348
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.360
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.427
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.428
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.429
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Valve bracket
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.016
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.017
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.018
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.019
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.020
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.021
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.022
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.023
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.024
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.025
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.026
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.027
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.028
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.029
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.030
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Wear.031
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print081
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print082
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print091
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print100
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print101
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print083
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print092
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print084
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print093
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print085
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print094
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print086
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print095
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print087
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print096
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print088
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print097
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print089
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print098
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print090
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Print099
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Blue stripe
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.208
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.209
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.210
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.211
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.212
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.213
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.214
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.215
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.216
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.217
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.218
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.219
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.220
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.221
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.222
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.223
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.224
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.225
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.226
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.227
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.228
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.229
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.230
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.231
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.232
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.233
+15:01:56 | INFO: Primitives created: 1
+15:01:56 | INFO: Extracting primitive: Line.234
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.235
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.236
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.237
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.238
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.239
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.240
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.241
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.242
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.243
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.244
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.245
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.246
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.247
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.248
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.249
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.250
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.251
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.252
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.253
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.254
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.255
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.256
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.257
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.258
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.259
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.260
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.261
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.262
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.263
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.264
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.265
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.266
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.267
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.268
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.269
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.270
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.271
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.273
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.274
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.275
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.276
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.277
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.278
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.279
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.280
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.281
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.282
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.283
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.284
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.285
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.286
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.287
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.288
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.289
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.290
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.291
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.292
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.293
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.294
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.295
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.296
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.297
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.298
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.299
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.300
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.301
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.302
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.303
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.304
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.305
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.306
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.307
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.308
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.309
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.310
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.311
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.312
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.313
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.314
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.315
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.316
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.317
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.318
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.319
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.320
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.321
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.322
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.323
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.324
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.325
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.326
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.327
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.328
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.329
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.330
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.331
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.332
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.333
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.334
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.409
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.410
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.411
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.412
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.413
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.414
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.415
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.416
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.417
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.418
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp.002
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp.003
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Coil
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Comm
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Conductor
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Print051
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Delta front
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Print052
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Edge lip
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Edge lip
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Edge lip
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Edge lip
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Edge lip
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: End clip
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Print060
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Print061
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Print062
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Print063
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Print064
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: MY2N base
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: PLC Delta ES2
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Arm
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.374
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.375
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.376
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.379
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.380
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.381
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.382
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.383
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.384
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.385
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.386
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Cap
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Cap.001
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Channel.004
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Channel.005
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Channel.006
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Channel.007
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Channel.008
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Channel.009
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Channel.010
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Channel.011
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Gauge.001
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Pin
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp base
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp collar
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp column
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp magnet
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp sensor
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Coil support
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Cover.001
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Collar
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Drill body
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Drill carriage
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Drive bracket
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Guide shoe
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Motor cap
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.377
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Line.378
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Chuck
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Collet
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Drill bit
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Vent
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Drill limit switch
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Drive.011
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Drive.012
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Electric clamp barrel
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Footplate
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Gear head
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Guide bracket
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Hub base
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Drive.010
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Optical aperture
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Index plate
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Route witness
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Seat liner
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Seat support
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Spindle cap
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Index pickup foot
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Inductive switch
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Lead screw
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Limit roller
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Linear guide
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Locknut
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Motor
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Motor cooling slot
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Mount
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Mount.001
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Optics
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Probe face
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Profile.002
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Profile.003
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Profile.004
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Profile.005
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Roller
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Sweeper
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Rod bearing
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Rotary output
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Runner.001
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Sensing bracket
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Sensing tip
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Sensor plate
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Shoulder.004
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Shoulder.005
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Shoulder.006
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Shoulder.007
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Shoulder.008
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Shoulder.009
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Shoulder.010
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Shoulder.011
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Solenoid
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Switch rail
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Switch.001
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Table brace
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Test solenoid
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Thread.001
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Through beam
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Trip lever
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp ram
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Clamp shoe
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Pad
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Z axis
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Print050
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Profile core
+15:01:57 | INFO: Primitives created: 1
+15:01:57 | INFO: Extracting primitive: Profile plate
+15:01:57 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Profile plate
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Relay cover
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Retaining clip
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.026
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.027
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.028
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.029
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.030
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.031
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.032
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.033
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.034
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.035
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.036
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.037
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Scuff.038
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Status
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Status.001
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: T slot
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: T slot
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: T slot
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Terminal block
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Terminal comb.001
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Line.272
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.032
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.033
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.034
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.035
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.036
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.037
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.038
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.039
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.040
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.041
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.042
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.043
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.044
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.045
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.046
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Wear.047
+15:01:58 | INFO: Primitives created: 1
+15:01:58 | INFO: Extracting primitive: Winding
+15:01:58 | INFO: Primitives created: 1
+15:02:00 | INFO: Finished glTF 2.0 export in 11.687746047973633 s
+
+Info: Saved "Festo_MPS.blend"

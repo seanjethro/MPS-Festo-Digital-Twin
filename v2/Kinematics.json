@@ -1,0 +1,267 @@
+{
+  "Feed": {
+    "parent": "DISTRIBUTING",
+    "axis": "Y",
+    "limits": [
+      -87,
+      0
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "-Z",
+    "glb_pivot_m": [
+      -0.11,
+      0.033,
+      -0.172
+    ],
+    "rest_local_blender_mm": [
+      -110,
+      172,
+      33
+    ],
+    "native_property": "Travel (mm)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Transfer": {
+    "parent": "DISTRIBUTING",
+    "axis": "RY",
+    "limits": [
+      -90,
+      90
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "648811 adjustable range",
+    "glb_axis": "-Z",
+    "glb_pivot_m": [
+      0.055,
+      0.092,
+      -0.04
+    ],
+    "rest_local_blender_mm": [
+      55,
+      40,
+      92
+    ],
+    "native_property": "Angle (deg)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Cup orientation": {
+    "parent": "Transfer",
+    "axis": "RY",
+    "limits": [
+      -90,
+      90
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "virtual leveling aid",
+    "follow": "negative Transfer angle",
+    "glb_axis": "-Z",
+    "glb_pivot_m": [
+      0.0,
+      0.165,
+      0.0
+    ],
+    "rest_local_blender_mm": [
+      0,
+      0,
+      165
+    ],
+    "native_property": "driven by Transfer",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Lift": {
+    "parent": "TESTING",
+    "axis": "Z",
+    "limits": [
+      0,
+      169
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      -0.13,
+      0.046,
+      -0.04
+    ],
+    "rest_local_blender_mm": [
+      -130,
+      40,
+      46
+    ],
+    "native_property": "Travel (mm)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Feeler": {
+    "parent": "TESTING",
+    "axis": "Z",
+    "limits": [
+      0,
+      15
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      -0.13,
+      0.24,
+      -0.04
+    ],
+    "rest_local_blender_mm": [
+      -130,
+      40,
+      240
+    ],
+    "native_property": "Travel (mm)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Eject": {
+    "parent": "TESTING",
+    "axis": "X",
+    "limits": [
+      0,
+      65
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+X",
+    "glb_pivot_m": [
+      -0.155,
+      0.227,
+      -0.04
+    ],
+    "rest_local_blender_mm": [
+      -155,
+      40,
+      227
+    ],
+    "native_property": "Travel (mm)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Index": {
+    "parent": "PROCESSING",
+    "axis": "RZ",
+    "limits": [
+      0,
+      60
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "648813 step",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      0.0,
+      0.114,
+      -0.04
+    ],
+    "rest_local_blender_mm": [
+      0,
+      40,
+      114
+    ],
+    "native_property": "Angle (deg)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Drill": {
+    "parent": "PROCESSING",
+    "axis": "Z",
+    "limits": [
+      -55,
+      0
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      0.078,
+      0.224,
+      -0.1751
+    ],
+    "rest_local_blender_mm": [
+      78,
+      175.1,
+      224
+    ],
+    "native_property": "Travel (mm)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Tool spin": {
+    "parent": "Drill",
+    "axis": "RZ",
+    "limits": [
+      0,
+      360
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      0.0,
+      -0.009,
+      0.0
+    ],
+    "rest_local_blender_mm": [
+      0,
+      0,
+      -9
+    ],
+    "native_property": "Angle (deg)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Check": {
+    "parent": "PROCESSING",
+    "axis": "Z",
+    "limits": [
+      -34,
+      0
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      -0.078,
+      0.164,
+      -0.1751
+    ],
+    "rest_local_blender_mm": [
+      -78,
+      175.1,
+      164
+    ],
+    "native_property": "Travel (mm)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  },
+  "Reject arm": {
+    "parent": "PROCESSING",
+    "axis": "RZ",
+    "limits": [
+      0,
+      63
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      0.134,
+      0.132,
+      0.095
+    ],
+    "rest_local_blender_mm": [
+      134,
+      -95,
+      132
+    ],
+    "native_property": "Angle (deg)",
+    "glb_note": "Apply delta from local rest. metre units. angles in degrees before conversion."
+  }
+}

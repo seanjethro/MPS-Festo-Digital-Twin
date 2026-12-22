@@ -1,0 +1,15 @@
+Festo MPS   /   Distributing · Testing · Processing
+
+Use Festo_MPS.blend for the studio lights and camera. The GLB uses metres, Y up, with embedded textures. Lighting in a GLB viewer depends on its environment. Geometry in the Blender file uses metres with millimetres displayed. Station origins are at the centre of each plate's upper surface, 775 mm above floor. The 25 mm plate stack is estimated. Dimensions.csv gives local mesh bounds and transforms, with reference rows at the end. Empty parent transforms are in the scene. The three station centres are 350 mm apart. This is a visual reconstruction for animation, unsuitable for fabrication or machine commissioning.
+
+Evidence and limits
+• Festo Didactic manuals 648811, 648812 and 648813, cover illustrations, design chapters and mounting pages 76, 88 and 78. The original assembly CD drawings were unavailable. The TU/e digital twin URL could not be opened. The component layouts use visual proportions against the plate, without calibrated photographs or certified tolerances. No manufacturer CAD was imported.
+• Festo MPS trolley 8033248/8033590 technical data, English table p19 and profile plate p22. Reference envelope 350 × 700 × 750 mm including wheels. The older trolley version is unconfirmed. Catalogue https://media.festo.com/media/114813_documentation.pdf#page=200
+• 648812 p95 gives a 240 mm mounting distance and 25 mm red part height. The raised red part datum is modeled at 240 mm. The actual measuring bracket datum is unverified. Black parts in the magazine share the 25 mm visual mesh despite the 2.5 mm difference on p83.
+• The local thesis describes a Delta DVP32ES200R and two FX3U clone 32MR units. Cases, control faces, wiring, valves, supports and fasteners are illustrative. Tubing and wires are static, with some unconnected ends. Internal mechanisms and electrical continuity are not modeled. Meshes can overlap.
+
+Motion
+Use exact node names in Kinematics.json. Translate relative to rest in mm divided by 1000 or rotate by the indicated degrees converted to radians about the signed glb_axis. Blender axes use the axis field. Apply the negative Transfer angle to Cup orientation as a virtual leveling joint. The compensation is an animation approximation. No drivers, collision physics, automatic grip attachment, production cycle or PLC connection are included. Index is one 60 degree step, repeat for further stations. 648811 specifies adjustable stops up to 180 degrees. Endpoint angles and all other travel are modeling choices. Reset or remove the display workpieces before animating a transfer.
+
+Independent checks
+Run verify.py with Python, trimesh and numpy in this directory. See checks.txt for the results. Endpoints demonstrate alignment in this scene only. The air slide ends at x 188 mm, 4 mm before the nearest nest edge at x 192 mm. Both surfaces are at 888 mm above floor at the handoff. A workpiece must travel on to the nest centre at x 230 mm. Neither full swept clearance nor successful physical transport is established.

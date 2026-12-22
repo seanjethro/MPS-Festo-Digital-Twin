@@ -1,0 +1,20 @@
+Blender 4.4.0 packed images 88
+Native controls passed Feed
+Transfer deg -90 cup tip mm [-460.0000305175781, 40.000003814697266, 846.0]
+Transfer deg 0.0 cup tip mm [-295.0000305175781, 40.000003814697266, 1011.0000610351562]
+Transfer deg 90 cup tip mm [-130.00001525878906, 40.000003814697266, 846.0]
+Transfer deg 0.0 cup tip mm [-295.0000305175781, 40.000003814697266, 1011.0000610351562]
+Native controls passed Transfer
+Native controls passed Lift
+Native controls passed Feeler
+Native controls passed Eject
+Native controls passed Index
+Native controls passed Drill
+Native controls passed Tool spin
+Native controls passed Check
+Native controls passed Reject arm
+DISTRIBUTING lowest harness Z mm relative to top, tray top -648 [(-644.8474526405334, 'Tube'), (-642.1110033988953, 'Cable.059'), (-642.0814394950867, 'Cable.060'), (-637.1333003044128, 'Cable.061'), (-633.1148743629456, 'Cable.062'), (-490.63724279403687, 'Cable.063')]
+TESTING lowest harness Z mm relative to top, tray top -648 [(-644.174337387085, 'Tube.001'), (-641.913652420044, 'Cable.158'), (-641.758918762207, 'Cable.159'), (-636.9172930717468, 'Cable.160'), (-633.0893635749817, 'Cable.161'), (-490.63724279403687, 'Cable.162')]
+PROCESSING lowest harness Z mm relative to top, tray top -648 [(-643.700897693634, 'Tube.002'), (-641.7735815048218, 'Cable.257'), (-641.4937973022461, 'Cable.258'), (-636.7337703704834, 'Cable.259'), (-633.3877444267273, 'Cable.260'), (-490.63724279403687, 'Cable.261')]
+Control samples checked. No changes saved.
+Read blend: "C:\Users\jethr\OneDrive\Dokumen\Reading material\TA\MPS\v2\Festo_MPS.blend"

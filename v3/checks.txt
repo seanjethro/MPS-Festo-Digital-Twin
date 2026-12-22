@@ -1,0 +1,32 @@
+Decoded embedded images 113 nodes 5395 meshes 1040 materials 128
+Materials with metal/roughness maps ['zinc', 'black.001', 'al.001', 'inox.001', 'cream', 'paint.001']
+Extensions ['KHR_materials_transmission', 'KHR_materials_emissive_strength', 'KHR_materials_ior']
+Envelope mm [[-533.4045738     0.         -350.00002384]
+ [ 545.00003904 1150.91824532  400.58000226]]
+DISTRIBUTING origin [-350.00002384  775.00003576    0.        ]
+TESTING origin [  0.         775.00003576   0.        ]
+PROCESSING origin [350.00002384 775.00003576   0.        ]
+All geometric nodes and vertices finite
+Feed pivot and sample child motion OK [-87, 0] mm -Z
+Leveled pickup tip [-460.00003815  846.00004339  -40.00000283]
+Leveled pickup tip [-129.99999523  846.00004339  -40.00000283]
+Transfer pivot and sample child motion OK [-90, 90] deg -Z
+Cup orientation pivot and sample child motion OK [-90, 90] deg -Z
+Lift pivot and sample child motion OK [0, 169] mm +Y
+Feeler pivot and sample child motion OK [0, 15] mm +Y
+Eject pivot and sample child motion OK [0, 65] mm +X
+Index pivot and sample child motion OK [-360, 0] deg +Y
+Drill pivot and sample child motion OK [-44, 0] mm +Y
+Tool spin pivot and sample child motion OK [0, 360] deg +Y
+Check pivot and sample child motion OK [-34, 0] mm +Y
+Reject arm pivot and sample child motion OK [-93, 0] deg +Y
+Work clamp pivot and sample child motion OK [-16, 0] mm -Z
+Air slide exit mm [163.99999748 892.99997937 -17.99999855]
+Drill horizontal centre mismatch mm 4.887989257440495e-05
+Check horizontal centre mismatch mm 4.887989257440495e-05
+PLC FX3U-32M CAD [150.00000596  97.19205275  85.99719405]
+PLC FX3U-32M CAD.001 [150.00000596  97.19205275  85.99719405]
+PLC Delta ES2 [145.00001073  90.00000358  61.5000017 ]
+clockwise -60 arrives under Check [ 272.00002223  889.00005817 -153.09996687]
+clockwise -120 arrives under Drill [ 428.00002545  889.00005817 -153.09996687]
+PASS for geometry, hierarchy, image and datum checks. No full swept-volume, contact or transport validation.

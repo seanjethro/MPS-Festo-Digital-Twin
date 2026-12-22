@@ -1,0 +1,245 @@
+{
+  "Feed": {
+    "parent": "DISTRIBUTING",
+    "axis": "Y",
+    "limits": [
+      -90,
+      0
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "-Z",
+    "glb_pivot_m": [
+      -0.13,
+      0.062,
+      -0.153
+    ],
+    "rest_local_blender_mm": [
+      -130,
+      153,
+      62
+    ]
+  },
+  "Transfer": {
+    "parent": "DISTRIBUTING",
+    "axis": "RY",
+    "limits": [
+      -90,
+      90
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "648811 adjustable range",
+    "glb_axis": "-Z",
+    "glb_pivot_m": [
+      0.05,
+      0.094,
+      0.0
+    ],
+    "rest_local_blender_mm": [
+      50,
+      0,
+      94
+    ]
+  },
+  "Cup orientation": {
+    "parent": "Transfer",
+    "axis": "RY",
+    "limits": [
+      -90,
+      90
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "virtual compensation for pickup alignment, not a confirmed physical joint",
+    "follow": "negative Transfer angle",
+    "glb_axis": "-Z",
+    "glb_pivot_m": [
+      0.0,
+      0.18,
+      0.0
+    ],
+    "rest_local_blender_mm": [
+      0,
+      0,
+      180
+    ]
+  },
+  "Lift": {
+    "parent": "TESTING",
+    "axis": "Z",
+    "limits": [
+      0,
+      167
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      -0.12,
+      0.048,
+      0.0
+    ],
+    "rest_local_blender_mm": [
+      -120,
+      0,
+      48
+    ]
+  },
+  "Feeler": {
+    "parent": "TESTING",
+    "axis": "Z",
+    "limits": [
+      0,
+      15
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      -0.12,
+      0.24,
+      0.0
+    ],
+    "rest_local_blender_mm": [
+      -120,
+      0,
+      240
+    ]
+  },
+  "Reject slide": {
+    "parent": "TESTING",
+    "axis": "Y",
+    "limits": [
+      -52,
+      0
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "-Z",
+    "glb_pivot_m": [
+      -0.12,
+      0.061,
+      -0.078
+    ],
+    "rest_local_blender_mm": [
+      -120,
+      78,
+      61
+    ]
+  },
+  "Eject": {
+    "parent": "TESTING",
+    "axis": "X",
+    "limits": [
+      0,
+      60
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+X",
+    "glb_pivot_m": [
+      -0.147,
+      0.227,
+      0.0
+    ],
+    "rest_local_blender_mm": [
+      -147,
+      0,
+      227
+    ]
+  },
+  "Index": {
+    "parent": "PROCESSING",
+    "axis": "RZ",
+    "limits": [
+      0,
+      60
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "648813 step",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      0.0,
+      0.104,
+      0.0
+    ],
+    "rest_local_blender_mm": [
+      0,
+      0,
+      104
+    ]
+  },
+  "Drill": {
+    "parent": "PROCESSING",
+    "axis": "Z",
+    "limits": [
+      -57,
+      0
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      0.06,
+      0.241,
+      -0.104
+    ],
+    "rest_local_blender_mm": [
+      60,
+      104,
+      241
+    ]
+  },
+  "Check": {
+    "parent": "PROCESSING",
+    "axis": "Z",
+    "limits": [
+      -57,
+      0
+    ],
+    "rest": 0,
+    "units": "mm",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      -0.06,
+      0.241,
+      -0.104
+    ],
+    "rest_local_blender_mm": [
+      -60,
+      104,
+      241
+    ]
+  },
+  "Reject arm": {
+    "parent": "PROCESSING",
+    "axis": "RZ",
+    "limits": [
+      -55,
+      0
+    ],
+    "rest": 0,
+    "units": "deg",
+    "basis": "estimated",
+    "glb_axis": "+Y",
+    "glb_pivot_m": [
+      0.103,
+      0.127,
+      0.132
+    ],
+    "rest_local_blender_mm": [
+      103,
+      -132,
+      127
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+Using Python 3.11.15 environment at: C:\Users\jethr\AppData\Local\Temp\mpsenv
+Resolved 3 packages in 698ms
+Downloading scipy (34.9MiB)
+Downloading cadquery-ocp (86.8MiB)
+Downloading scipy (34.9MiB)
+Downloading cadquery-ocp (86.8MiB)
+ Downloaded scipy
+ Downloaded cadquery-ocp
+Prepared 2 packages in 2m 44s
+Installed 2 packages in 827ms
+ + cadquery-ocp==7.7.2
+ + scipy==1.17.1

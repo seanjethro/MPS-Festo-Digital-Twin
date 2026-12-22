@@ -1,0 +1,23 @@
+Using Python 3.11.15 environment at: C:\Users\jethr\AppData\Local\Temp\mpsenv
+Resolved 11 packages in 759ms
+Downloading pillow (6.9MiB)
+Downloading bpy (309.9MiB)
+Downloading cython (2.7MiB)
+Downloading numpy (15.1MiB)
+ Downloaded cython
+ Downloaded pillow
+ Downloaded numpy
+ Downloaded bpy
+Prepared 11 packages in 1m 00s
+Installed 11 packages in 1.62s
+ + bpy==4.4.0
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + cython==3.3.2
+ + idna==3.22
+ + numpy==1.26.4
+ + pillow==13.0.0
+ + requests==2.34.2
+ + trimesh==5.2.6
+ + urllib3==2.8.1
+ + zstandard==0.26.0

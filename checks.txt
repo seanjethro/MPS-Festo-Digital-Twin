@@ -1,0 +1,26 @@
+Nodes 2277 embedded images 14 materials 23
+Bounds mm [[-5.25500036e+02  1.11758709e-05 -3.65000028e+02]
+ [ 5.25500036e+02  1.13499287e+03  4.20500009e+02]]
+Feed local pivot verified, applied test transforms [-90, 0] mm -Z
+Cup tip mm with counter rotation [-480.00001907  848.00001764    0.        ]
+Cup tip mm with counter rotation [-120.00000477  848.00001764    0.        ]
+Transfer local pivot verified, applied test transforms [-90, 90] deg -Z
+Cup orientation local pivot verified, applied test transforms [-90, 90] deg -Z
+Lift local pivot verified, applied test transforms [0, 167] mm +Y
+Feeler local pivot verified, applied test transforms [0, 15] mm +Y
+Reject slide local pivot verified, applied test transforms [-52, 0] mm -Z
+Eject local pivot verified, applied test transforms [0, 60] mm +X
+Index local pivot verified, applied test transforms [0, 60] deg +Y
+Drill local pivot verified, applied test transforms [-57, 0] mm +Y
+Check local pivot verified, applied test transforms [-57, 0] mm +Y
+Reject arm local pivot verified, applied test transforms [-55, 0] deg +Y
+Air slide [[ 0.93998861  0.34120581  0.         -0.093     ]
+ [-0.34120581  0.93998861  0.          0.99000001]
+ [ 0.          0.          1.          0.        ]
+ [ 0.          0.          0.          1.        ]]
+Lift top [-120.00000477  990.00001383    0.        ]
+Index input [230.00002384 888.00006771   0.        ]
+Bed [0.29893979 0.008      0.055     ] [ 46.13517397 935.24005194   0.        ]
+Bed.001 [0.10406249 0.008      0.055     ] [-119.99999638  801.73309325   81.65466613]
+Transform checks only. No collision or physical qualification.
+PASS: 3 plate footprints, 11 joint child motion tests and modeled handoff coordinates

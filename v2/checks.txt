@@ -1,0 +1,26 @@
+Decoded embedded images 94 nodes 4305 meshes 828 materials 106
+Materials with metal/roughness maps ['zinc', 'al.001', 'inox.001', 'cream', 'black.001', 'paint.001']
+Extensions ['KHR_materials_transmission', 'KHR_materials_emissive_strength', 'KHR_materials_ior']
+Envelope mm [[-525.40458739    0.         -350.00002384]
+ [ 534.00000185 1150.91824532  416.1071618 ]]
+DISTRIBUTING origin [-350.00002384  775.00003576    0.        ]
+TESTING origin [  0.         775.00003576   0.        ]
+PROCESSING origin [350.00002384 775.00003576   0.        ]
+All geometric nodes and vertices finite
+Feed pivot and sample child motion OK [-87, 0] mm -Z
+Leveled pickup tip [-460.00003815  846.00004339  -40.00000283]
+Leveled pickup tip [-129.99999523  846.00004339  -40.00000283]
+Transfer pivot and sample child motion OK [-90, 90] deg -Z
+Cup orientation pivot and sample child motion OK [-90, 90] deg -Z
+Lift pivot and sample child motion OK [0, 169] mm +Y
+Feeler pivot and sample child motion OK [0, 15] mm +Y
+Eject pivot and sample child motion OK [0, 65] mm +X
+Index pivot and sample child motion OK [0, 60] deg +Y
+Drill pivot and sample child motion OK [-55, 0] mm +Y
+Tool spin pivot and sample child motion OK [0, 360] deg +Y
+Check pivot and sample child motion OK [-34, 0] mm +Y
+Reject arm pivot and sample child motion OK [0, 63] deg +Y
+Air slide exit mm [168.99999911 892.99996258 -40.00000283]
+Drill horizontal centre mismatch mm 5.0623328434085124e-05
+Check horizontal centre mismatch mm 5.0623328434085124e-05
+PASS for geometry, hierarchy, image and datum checks. No full swept-volume, contact or transport validation.

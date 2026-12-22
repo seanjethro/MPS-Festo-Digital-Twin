@@ -1,0 +1,15 @@
+from pathlib import Path
+p=Path('build.py').read_text()
+p=p.replace("x,60,94,8,40","x,68,94,8,40").replace("x,45+j1*1.4","x,49+j1*1.15").replace("x,57,94,13","x,60,94,13")
+p=p.replace("56,50,'rubber','Z',64","58,50,'rubber','Z',64")
+p=p.replace("C('Measuring sensor',-130,40,332,24,65,'inox')","ring('Measuring sensor',-130,40,332,24,9,65,'inox')")
+p=p.replace("C('Nut',-130,40,z,31,7,'zinc','Z',6)","ring('Nut',-130,40,z,31,10,7,'zinc','Z',6)")
+p=p.replace("C('Probe',0,0,33,7,66)","C('Probe',0,0,33,7,66)")
+p=p.replace("C('Collar',0,0,7,33,29,'black')","C('Collar',0,0,8,33,26,'black')")
+p=p.replace("C('Chuck',0,0,-6,23,20,'inox')","C('Chuck',0,0,-6,23,20,'inox')")
+p=p.replace("B('Returns',(x,115,1235),(48,1050,2470)","B('Returns',(x,300,1235),(48,700,2470)")
+p=p.replace("S.view_settings.exposure=-.23","S.view_settings.exposure=-.38")
+p=p.replace("S.render.filepath='//Renders/Overview.png'","S.render.filepath='//Renders/Overview.png'")
+p=p.replace("S.render.use_persistent_data=False","S.render.use_persistent_data=False")
+Path('build.py').write_text(p)
+

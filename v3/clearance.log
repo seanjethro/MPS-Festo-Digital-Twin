@@ -1,0 +1,12 @@
+Index 51 0 []
+Work clamp 3 0 []
+Drill 21 0 []
+Check 2 0 []
+Lift 10 0 []
+Transfer 14 0 []
+Feed 2 0 []
+Reject arm 2 1 [(('Sweeper', 'Rotary output'), 13)]
+Eject 4 0 []
+Feeler 2 0 []
+Tool spin 3 0 []
+Read blend: "C:\Users\jethr\OneDrive\Dokumen\Reading material\TA\MPS\v3\Festo_MPS.blend"
