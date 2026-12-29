@@ -22,6 +22,7 @@ the station is a guess, and only the outside size of the valve block is official
 
 ## Viewing it
 
+    npm install              # once: fetches three.js
     ./preview.sh             # writes preview.html, one file that opens by double-clicking
 
 `index.html` and `viewer.js` are the same page for use inside a site. They need `three@0.180`
