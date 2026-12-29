@@ -214,5 +214,120 @@
     "kind": "estimated from photos",
     "confidence": "low",
     "source": "public line video at 3 s; size assumed"
+  },
+  "testing_station_offset": {
+    "value": 350,
+    "kind": "published",
+    "confidence": "high",
+    "source": "table width; station 2 stands directly to the right"
+  },
+  "testing_handover": {
+    "value": "workpiece base z 50 at x 246, y 19; the arm stops 4.7 deg above level",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "red workpiece on the lowered lift at 94 s stands about 50 mm above the table"
+  },
+  "testing_lift_travel": {
+    "value": 91,
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "lowered workpiece at z 50, upper slide floor at z 141"
+  },
+  "testing_column": {
+    "value": "35 square, 415 high, centre x 207, y -48",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error"
+  },
+  "testing_lift_tube": {
+    "value": "20 diameter, centre x 168, y -42, top bracket at z 366; guide rod 6 at x 149, y -58",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error; diameters read by eye"
+  },
+  "testing_ejector": {
+    "value": "body 120 x 27 x 22, x 95 to 215, travel 82",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error; the travel is assumed, no type plate is readable"
+  },
+  "testing_cable_chain": {
+    "value": "15 links of 35, 35 wide, bend radius 31",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error; make unknown"
+  },
+  "testing_height_gauge": {
+    "value": "plate 54 x 50 x 9, underside at z 162.5, sensor block above it",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error; the rest height is set so that it touches both workpiece heights"
+  },
+  "testing_air_slide": {
+    "value": "230 x 60 x 27, floor z 141 at x 312, slope 6.5 deg",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error"
+  },
+  "testing_slide_post": {
+    "value": "35 square, 166 high, centre x 441, y -30.5",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error"
+  },
+  "testing_reject_slide": {
+    "value": "216 x 55, floor z 46 at x 312, slope 4.5 deg, holds 5",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error; the low end stop is assumed"
+  },
+  "testing_sensors": {
+    "value": "capacitive 18 mm, inductive 12 mm, slanting reflex light barrier with reflector",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error; types judged by their looks"
+  },
+  "testing_regulator": {
+    "value": "same unit as station 1, moved 362 right, 12 forward and 17 down",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error"
+  },
+  "testing_relays": {
+    "value": "six, 20.6 mm pitch, x 340 to 463",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error"
+  },
+  "testing_panel_and_terminal": {
+    "value": "copied from the distribution station",
+    "kind": "assumed",
+    "confidence": "low",
+    "source": "the touchscreen stands in front of this panel in the photos"
+  },
+  "testing_step_times_s": {
+    "value": {
+      "sensors": 3.2,
+      "lift up": 0.75,
+      "measuring 25 mm": 0.65,
+      "measuring 22.5 mm": 0.4,
+      "lift down with black piece": 0.45,
+      "push": 0.4
+    },
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "line video: 113.6 to 118.7 s (black), 96.6 to 99.3 s (red). Lift and ejector return after a good workpiece are not visible and are assumed"
+  },
+  "testing_line_order": {
+    "value": "station 1 waits until the lift is down again",
+    "kind": "assumed",
+    "confidence": "low",
+    "source": "needed so the arm and lift do not meet; the real program is not known"
+  },
+  "testing_reject_rule": {
+    "value": "workpieces lower than 24 mm are rejected",
+    "kind": "assumed",
+    "confidence": "medium",
+    "source": "the video shows black 22.5 mm pieces rejected and red and silver 25 mm pieces passed"
   }
 }

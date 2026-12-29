@@ -1,4 +1,4 @@
-station1.raw.glb
+*.raw.glb
 preview.html
 viewer.min.js
 node_modules
