@@ -1,0 +1,200 @@
+{
+  "_about": "Units mm. x right, y back, z up from the centre of the table top. A photo-matched simulation, not an exact digital twin.",
+  "table_width_depth": {
+    "value": [
+      350,
+      700
+    ],
+    "kind": "published",
+    "confidence": "high",
+    "source": "Festo Didactic Factory Automation product guide (web)"
+  },
+  "trolley_height": {
+    "value": 750,
+    "kind": "published",
+    "confidence": "medium",
+    "source": "Festo Didactic Factory Automation product guide (web), MPS trolley 350 x 700; the real cart version is unconfirmed"
+  },
+  "table_groove_pitch": {
+    "value": 50,
+    "kind": "assumed",
+    "confidence": "medium",
+    "source": "Festo confirms 50 mm only for the 700 x 700 plate; 14 grooves over 700 mm fits all three views"
+  },
+  "workpiece_diameter": {
+    "value": 40,
+    "kind": "published",
+    "confidence": "high",
+    "source": "Festo Didactic Factory Automation product guide (web)"
+  },
+  "workpiece_height": {
+    "value": {
+      "red": 25,
+      "silver": 25,
+      "black": 22.5
+    },
+    "kind": "published",
+    "confidence": "high",
+    "source": "Festo Didactic Factory Automation product guide (web) and manual 648812"
+  },
+  "pusher_cylinder": {
+    "value": "DSNU-8-80: stroke 80, barrel 9.3, head 15, L2 126, rod 4",
+    "kind": "published",
+    "confidence": "high",
+    "source": "Festo DSNU catalogue 2019/04 p.17"
+  },
+  "rotary_drive": {
+    "value": "DSR-16-180: 180 deg, B3 78, H1 27, H3 56.5, L1 75.8, L2 29, L5 22.5, shaft 10",
+    "kind": "published",
+    "confidence": "high",
+    "source": "Festo DSR catalogue 2008/10 p.9"
+  },
+  "valve_terminal": {
+    "value": "CPV10, 3 valves: L1 60, L4 71, L5 52.8",
+    "kind": "published",
+    "confidence": "high",
+    "source": "Festo CPV catalogue 2026/06 p.48; photo measures the visible face as about 59 x 53"
+  },
+  "air_regulator": {
+    "value": "LFR-1/8-D-MINI: length 193, knob 31, body 39",
+    "kind": "published",
+    "confidence": "medium",
+    "source": "Festo part sheet 159634; which letter names which dimension was inferred"
+  },
+  "plc": {
+    "value": [
+      150,
+      90,
+      86
+    ],
+    "kind": "published",
+    "confidence": "high",
+    "source": "v3/references/fx3u-32m_a.stp, Mitsubishi CAD: 150 x 86, and 97 deep including mounting tabs. The lab unit is an FX3U-type board, so its case may differ"
+  },
+  "magazine_tube": {
+    "value": "outside 47, inside 42, top at z 300",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "photos; tube top is the weakest match"
+  },
+  "magazine_base": {
+    "value": "54 wide, 48 high, y -36 to 249, front end an open ribbed moulding, arm side cut away below z 27",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "photos and public line video, frames at 9, 28 and 30.3 s; rib layout is approximate"
+  },
+  "pusher_bar": {
+    "value": "20 wide nose, bar end y 243 at rest",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "video frames; the link to the cylinder rod is hidden in every view and is assumed"
+  },
+  "arm_pivot": {
+    "value": [
+      77,
+      48,
+      78
+    ],
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "photos"
+  },
+  "arm_radius": {
+    "value": 170,
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "photos: pivot to suction cup"
+  },
+  "pickup_point": {
+    "value": [
+      -93,
+      19
+    ],
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "video frame at 71.3 s"
+  },
+  "suction_cup_shape": {
+    "value": "blue cup, 10 to 5 cone on an 8 mm stem",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "side photo v2/ref4.png shows a small blue tip; its size is not readable"
+  },
+  "xma2_block": {
+    "value": [
+      91,
+      77,
+      34
+    ],
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "close-up v2/ref6.png scaled to the measured outline; heights assumed"
+  },
+  "vacuum_switch": {
+    "value": [
+      17.5,
+      63,
+      49
+    ],
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "photo, height assumed"
+  },
+  "sensors_b4_ipfi": {
+    "value": "bracket 31 x 48, black sensor behind it",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "public line video, frames at 9, 28 and 30.3 s"
+  },
+  "cable_ducts": {
+    "value": "30 wide, 40 high, y -127 and -326",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "photo"
+  },
+  "button_panel": {
+    "value": "332 x 150, tilted 16 deg",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "front photo; tilt assumed"
+  },
+  "step_times_ms": {
+    "value": {
+      "S1": 1016.2,
+      "S2": 1516.9,
+      "S3": 95.7,
+      "S4": 535.7,
+      "S5": 4019.8,
+      "S6": 47.3,
+      "S7": 1381.6
+    },
+    "kind": "measured",
+    "confidence": "high",
+    "source": "thesis, 300 cycles"
+  },
+  "_left_out": "wires, air hoses, screws, terminal numbers, tape labels, room",
+  "pickup_floor": {
+    "value": 36,
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "public line video, frames at 9, 28 and 30.3 s: a 25 mm workpiece stands about 13 mm above the 48 mm rim"
+  },
+  "pusher_cylinder_position": {
+    "value": "x -76, z 14, y -5 to 121, under the arm side of the base",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "top view at 72 s: fittings about 106 mm apart, which fits the DSNU-8-80 length"
+  },
+  "arm_end_hole": {
+    "value": 19,
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "public line video, frames at 9, 28 and 30.3 s"
+  },
+  "magazine_slots": {
+    "value": "10 wide, z 140-257 facing the arm, z 205-280 opposite",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "video frames at 30.3 and 72 s"
+  }
+}

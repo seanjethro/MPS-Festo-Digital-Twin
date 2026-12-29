@@ -1,0 +1,13 @@
+# Distribution station
+
+A photo-matched 3D model of the Festo MPS distribution station. It is not an exact digital twin.
+`dimensions.json` lists the source and confidence of every size.
+
+    pip install build123d trimesh pillow
+    python build_model.py    # writes station1.raw.glb
+    ./compress.sh            # writes station1.glb for the web (meshopt + WebP)
+
+Moving parts are separate named nodes: `pusher`, `arm`, `cup` and `piece_red`, `piece_black`, `piece_silver`.
+Units inside the station are mm: x right, y back, z up. A push moves `pusher` by -80 in y.
+Rotate `arm` about y (-90 is pickup) and give `cup` the opposite angle to keep it level.
+No manufacturer CAD is included. Wires and tubing are left out on purpose.
