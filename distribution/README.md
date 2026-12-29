@@ -12,6 +12,8 @@ A photo-matched 3D model of the Festo MPS distribution station. It is not an exa
 `parts/` holds the rotary drive, pusher cylinder and air regulator as STEP files that open in Inventor.
 `parts.py` draws them from Festo's published dimension tables, so the overall and mounting sizes are
 official. Small details such as grips and roundings are read off the drawings. They are not Festo CAD files.
+The suction cup, reed switch and valve block are there too. For the cup and switch the exact model fitted to
+the station is a guess, and only the outside size of the valve block is official. The station does not use these three files.
 
 ## Viewing it
 

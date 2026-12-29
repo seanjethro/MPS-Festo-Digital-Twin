@@ -2,7 +2,7 @@
 
   python parts.py      writes parts/*.step
 
-Letters follow the tables in Festo's catalogues DSR, DSNU and LFR (2025). Shapes the
+Letters follow the tables in Festo's catalogues DSR, DSNU, LFR, VAS and SME-10M (2025) and CPV (2026). Shapes the
 tables do not dimension, such as grips and roundings, are read off the drawings.
 """
 import math
@@ -101,7 +101,44 @@ def lfr_mini():
     return {"knob": knob, "ring": ring, "head": head, "guard": guard, "drain": drain, "gauge": gauge}
 
 
-PARTS = {"DSR-16-180-P_11910": dsr_16, "DSNU-8-80-P-A_19181": dsnu_8_80, "LFR-18-D-MINI-A_159634": lfr_mini}
+def vas_8():
+    """VAS-8-M5-PUR-B, part 1396086. Lip at z = 0. The exact model on the station is a guess from its blue colour."""
+    D, D1, D2, L, L1, L2, L3, AF = 5, 2, 8, 19, 11.3, 2.85, 16.15, 8
+    z = L - L1
+    stem = b.extrude(b.Plane((0, 0, z + .6)) * b.RegularPolygon(AF / 2, 6, major_radius=False), L3 - z - 1.4)
+    stem += cyl(7.4, (0, 0, L3 - .8), (0, 0, 1), .8) + cyl(D, (0, 0, L3), (0, 0, 1), L2)
+    cup = b.Cone(D2 / 2, 2.6, 3.4, align=MIN) + cyl(6, (0, 0, 3), (0, 0, 1), z - 2.4)
+    cup -= b.Cone(D2 / 2 - .5, D1 / 2, 2.6, align=MIN)
+    bore = cyl(D1, (0, 0, -1), (0, 0, 1), L + 2)
+    return {"cup": cup - bore, "stem": stem - bore}
+
+
+def sme_10m():
+    """SME-10M reed switch without cable, along x. The exact model on the station is a guess."""
+    B1, D1, H1, L3 = 3, 2.15, 4.6, 26.6
+    body = b.fillet(box(0, L3, -B1 / 2, B1 / 2, 0, H1).edges().filter_by(b.Axis.X), .6)
+    body -= cyl(2.4, (6, 0, H1 - .8), (0, 0, 1), 2)
+    return {"body": body, "cable": cyl(D1, (L3, 0, H1 / 2), (1, 0, 0), 12)}
+
+
+def cpv10():
+    """CPV10 valve terminal with three valves. Only the outside size is official; the faces are simplified."""
+    L1, L4, L5 = 60, 71, 52.8
+    out = {}
+    for i, x in enumerate((0, L1 - 15)):
+        out[f"end_plate_{i + 1}"] = b.fillet(box(x, x + 15, 0, L5, 0, L4).edges().filter_by(b.Axis.Z), 1)
+    for i in range(3):
+        x = 15 + 10 * i
+        v = b.chamfer(box(x + .1, x + 9.9, .6, L5 - .6, 1, L4 - .5).edges().filter_by(b.Axis.Y), .5)
+        for y in (15, 38):
+            v -= cyl(3, (x + 5, y, L4 - 1.5), (0, 0, 1), 3)                # manual overrides
+        v -= cyl(7, (x + 5, L5 - 6, 52), (0, 1, 0), 10)                    # air port
+        out[f"valve_{i + 1}"] = v
+    return out
+
+
+PARTS = {"DSR-16-180-P_11910": dsr_16, "DSNU-8-80-P-A_19181": dsnu_8_80, "LFR-18-D-MINI-A_159634": lfr_mini,
+         "VAS-8-M5-PUR-B_1396086": vas_8, "SME-10M": sme_10m, "CPV10-3-valves": cpv10}
 
 if __name__ == "__main__":
     out = Path(__file__).parent / "parts"
