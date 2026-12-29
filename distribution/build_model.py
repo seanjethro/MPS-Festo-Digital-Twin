@@ -16,6 +16,8 @@ import trimesh
 from PIL import Image, ImageDraw, ImageFont
 from trimesh.visual.material import PBRMaterial
 
+import parts
+
 HERE = Path(__file__).parent
 TEX = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "textures"
 
@@ -23,10 +25,10 @@ TEX = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "textures"
 PLATE_W, PLATE_D, TROLLEY_H, SLOT = 350, 700, 750, 50
 PIECE_D, PIECE_H = 40, {"red": 25, "silver": 25, "black": 22.5}
 STROKE = 80                                        # DSNU-8-80
-DSNU = dict(barrel=9.3, head=15, l2=46 + 80, g=10, rod=4, wf=16)
+DSNU = dict(l2=46 + 80, g=10, rod=4, wf=16)
 DSR = dict(b3=78, h1=27, h3=56.5, l5=22.5, l2=29, l1=75.8, d1=10, d3=24)
 CPV = dict(w=60, d=71, h=52.8)                     # CPV10, three valves (L1, L4, L5)
-FRL = dict(knob=31, body=39, w=76, block=40, total=193)
+FRL = dict(knob=31, body=39, w=76, block=40, total=193, drain=15, gauge=69, front=56)
 PLC = dict(w=150, d=86, h=90)                      # FX3U-32M, checked against v3/references STEP file
 
 # ---- Positions from photos (estimates) -------------------------------------
@@ -369,12 +371,12 @@ add(box(x1 + 1, x1 + 11, 135, 243, 0, 9), "zinc", "magazine")
 for y in (150, 189, 228):
     bolt((x1 + 6, y, 9), "magazine", d=6.5, h=4)
 
-add(cyl(DSNU["barrel"], (CX, CY, CZ), (0, 1, 0), DSNU["l2"]), "steel", "magazine")
+ram = parts.dsnu_8_80()
+add(b.Location((CX, CY, CZ)) * ram["body"].rotate(b.Axis.Y, 90), "aluminium", "magazine")
+add(b.Location((CX, CY, CZ)) * ram["nut"], "steel", "magazine")
 for y in (CY, end - DSNU["g"]):
-    add(cyl(DSNU["head"], (CX, y, CZ), (0, 1, 0), DSNU["g"], .6), "aluminium", "magazine")
     add(cyl(8, (CX + 6, y + 5, CZ), (1, 0, 0), 7, .5), "steel", "magazine")
     add(cyl(8.6, (CX + 13, y + 5, CZ), (1, 0, 0), 4, .6), "blue", "magazine")
-add(cyl(12, (CX, end, CZ), (0, 1, 0), 9), "steel", "magazine")
 for y in (CY + 20, end - 36):                       # reed switches 1B1 and 1B2
     add(box(CX + 3.5, CX + 9, y, y + 22, CZ - 5, CZ + 1, 1), "black", "magazine")
 
@@ -410,28 +412,29 @@ sensor("sensor_ipfi", 152, -288)
 group("drive")
 px, py, pz = PIVOT
 f0 = py + 24                                        # front face of the drive body
-foot = pz - DSR["h1"]
-dr = box(px - DSR["b3"] / 2, px + DSR["b3"] / 2, f0, f0 + DSR["l5"], foot, foot + 13, 1.5)
-dr += cyl(2 * (DSR["h3"] - DSR["h1"]), (px, f0, pz), (0, 1, 0), DSR["l5"], 1.2)
-add(dr, "zinc", "drive")
-add(cyl(48, (px, f0 + DSR["l5"], pz), (0, 1, 0), DSR["l1"] - DSR["l2"] - DSR["l5"], 2), "black", "drive")
-add(cyl(DSR["d3"], (px, f0 - 3.5, pz), (0, 1, 0), 4), "steel", "drive")
+foot = pz + DSR["h1"]                               # the drive hangs upside down, so its foot is on top
+drive = {k: b.Location((px, f0, pz)) * v.rotate(b.Axis.Y, 180) for k, v in parts.dsr_16().items()}
+add(drive["body"], "zinc", "drive")
+add(drive["cover"], "black", "drive")
+add(drive["shaft"], "steel", "drive")
 for s in (-1, 1):
-    add(box(*sorted((px + s * 22, px + s * 42)), f0 - 26, f0 + 40, 0, 3, .6), "zinc", "drive")
+    add(box(*sorted((px + s * 22, px + s * 42)), f0 - 26, f0 + 1, 0, 3, .6), "zinc", "drive")
     bolt((px + s * 34, f0 - 14, 3), "drive")
-add(box(px - 42, px + 42, f0 - 2, f0 + 1.2, 0, foot + 14, .5) + box(px - 40, px + 40, f0, f0 + 30, foot - 3, foot),
-    "zinc", "drive")
+plate = box(px - 42, px + 42, f0 - 2, f0, 0, pz + 26, .5) - cyl(26, (px, f0 - 3, pz), (0, 1, 0), 4)
+add(plate, "zinc", "drive")
+for s in (-1, 1):
+    bolt((px + s * 23, f0 - 2, pz + 20.5), "drive", (0, -1, 0), 8.5, 3)
 bracket = b.Box(92, 24, 26).moved(b.Location((px, f0 + 33, 138)))
 bracket = b.chamfer(bracket.edges().filter_by(b.Axis.X).group_by(b.Axis.Y)[0].group_by(b.Axis.Z)[-1], 8)
 add(bracket, "zinc", "drive")
 for s in (-1, 1):
-    add(box(px + s * 20 - 6, px + s * 20 + 6, f0 + 21, f0 + 24, pz + 8, 130), "zinc", "drive")
+    add(box(px + s * 20 - 6, px + s * 20 + 6, f0 + 18, f0 + 21, foot, 130) + box(px + s * 20 - 6, px + s * 20 + 6, f0 + 4, f0 + 21, foot, foot + 2), "zinc", "drive")
     add(cyl(7, (px + s * 20, f0 + 18, 112), (0, 1, 0), 4, .5), "steel", "drive")
-for s in (-1, 1):                                   # stop clamps and flow controls
-    add(box(px + s * 19 - 8, px + s * 19 + 8, f0 + 3, f0 + 19, pz + 22, pz + 31, 1), "zinc", "drive")
-    bolt((px + s * 19, f0 + 11, pz + 31), "drive", d=7, h=5)
-    add(cyl(9, (px + s * 24, f0 + 11, pz + 26), (s, 0, 0), 14, .8), "steel", "drive")
-    add(cyl(10, (px + s * 38, f0 + 11, pz + 26), (s, 0, 0), 4, .6), "blue", "drive")
+for s in (-1, 1):                                   # flow controls in the ports of the foot
+    add(box(px + s * 19 - 8, px + s * 19 + 8, f0 + 3, f0 + 16, foot + 2, foot + 11, 1), "zinc", "drive")
+    bolt((px + s * 19, f0 + 9, foot + 11), "drive", d=7, h=5)
+    add(cyl(9, (px + s * 24, f0 + 9, foot + 6), (s, 0, 0), 14, .8), "steel", "drive")
+    add(cyl(10, (px + s * 38, f0 + 9, foot + 6), (s, 0, 0), 4, .6), "blue", "drive")
 for dx in (-16, 6):                                 # sensor plugs, left of centre
     add(cyl(11, (px + dx, f0 + 36, 151), (0, 0, 1), 5, .5), "steel", "drive")
     add(cyl(10, (px + dx, f0 + 36, 156), (0, 0, 1), 18, 1.5), "black", "drive")
@@ -472,7 +475,7 @@ for i in range(14):
 add(knob, "blue", "regulator")
 add(cyl(36, (fx, fy_, ft - 46), (0, 0, 1), 9, 1), "black", "regulator")
 add(cyl(FRL["body"], (fx, fy_, ft - 100), (0, 0, 1), 56, 1.5), "zinc", "regulator")
-add(cyl(34, (fx, fy_, ft - FRL["total"] + 10), (0, 0, 1), 86, 3), "aluminium", "regulator")
+add(cyl(34, (fx, fy_, ft - FRL["total"]), (0, 0, 1), 96, 3), "aluminium", "regulator")
 add(cyl(43, (fx, fy_, ft - 48), (0, 0, 1), 3, .5), "aluminium", "regulator")
 add(cyl(36, (fx, fy_, ft - 104), (0, 0, 1), 5, .5), "black", "regulator")
 for i, (hh, ww) in enumerate(((2.2, 60), (1.2, 74), (1.2, 74), (1.2, 50), (3, 74))):  # bowl label, printed lines
@@ -482,14 +485,16 @@ for i, (hh, ww) in enumerate(((2.2, 60), (1.2, 74), (1.2, 74), (1.2, 50), (3, 74
 add(cyl(13, (fx - 28, fy_, ft - 112), (0, 0, 1), 30, 1), "steel", "regulator")      # pressure switch
 add(cyl(14.5, (fx - 28, fy_, ft - 100), (0, 0, 1), 5, .6), "steel", "regulator")
 add(cyl(14, (fx - 28, fy_, ft - 126), (0, 0, 1), 15, 1.4), "blue", "regulator")
-add(cyl(12, (fx, fy_, ft - FRL["total"]), (0, 0, 1), 12, 1), "black", "regulator")
+base = ft - FRL["total"]
+add(cyl(20, (fx, fy_, base - 5), (0, 0, 1), 16, 1) + cyl(5.6, (fx, fy_, base - FRL["drain"]), (0, 0, 1), 15), "black", "regulator")
 for s in (-1, 1):
     blk = box(*sorted((fx + s * 17, fx + s * FRL["w"] / 2)), fy_ - 20, fy_ + 20, ft - 84, ft - 45)
     outer = blk.faces().sort_by(b.Axis.X)[-1 if s > 0 else 0]
     add(b.chamfer(outer.edges(), 3), "black", "regulator")
 add(box(fx + 20, fx + 34, fy_ - 12, fy_ + 12, ft - 45, ft - 44.6), "white", "regulator")
-gy = fy_ - 19
-add(cyl(39, (fx, gy, ft - 66), (0, -1, 0), 27, 1.5) - cyl(35.5, (fx, gy - 25, ft - 66), (0, -1, 0), 4), "bezel", "regulator")
+gy, gz = fy_ - FRL["front"] + 27, ft - FRL["gauge"]
+add(cyl(11, (fx, fy_ - 18, gz), (0, -1, 0), 14), "steel", "regulator")
+add(cyl(39, (fx, gy - 5, gz), (0, -1, 0), 22, 1.5) - cyl(35.5, (fx, gy - 25, gz), (0, -1, 0), 4), "bezel", "regulator")
 dial = Image.new("RGB", (512, 512), (232, 229, 214))
 dr_, C = ImageDraw.Draw(dial), 256
 for i in range(33):
@@ -506,7 +511,7 @@ dr_.ellipse([C - 24, C - 24, C + 24, C + 24], (12, 90, 160))
 mask = Image.new("L", dial.size, 0)
 ImageDraw.Draw(mask).ellipse([0, 0, 511, 511], 255)
 dial.putalpha(mask)                                 # round face, so no corners show past the bezel
-gz, h = ft - 66, 17.7
+h = 17.7
 decal("dial", [(fx - h, gy - 25.1, gz + h), (fx + h, gy - 25.1, gz + h), (fx + h, gy - 25.1, gz - h), (fx - h, gy - 25.1, gz - h)], "regulator", dial)
 add(box(fx + 31, fx + 42, fy_ - 34, fy_ - 20, ft - 76, ft - 62, 2), "red", "regulator")
 add(box(fx - 42, fx + 42, 124, 214, 0, 3, .6) + box(fx - 36, fx + 36, 211, 214, 0, ft - 42, .6), "zinc", "regulator")

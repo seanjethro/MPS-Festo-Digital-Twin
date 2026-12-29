@@ -2,3 +2,4 @@ station1.raw.glb
 preview.html
 viewer.min.js
 node_modules
+__pycache__/

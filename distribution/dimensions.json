@@ -38,16 +38,16 @@
     "source": "Festo Didactic Factory Automation product guide (web) and manual 648812"
   },
   "pusher_cylinder": {
-    "value": "DSNU-8-80: stroke 80, barrel 9.3, head 15, L2 126, rod 4",
+    "value": "DSNU-8-80: stroke 80, barrel 9.3, heads 16 round with 14 flats, L2 126, nut 19 A/F, rod 4",
     "kind": "published",
     "confidence": "high",
-    "source": "Festo DSNU catalogue 2019/04 p.17"
+    "source": "Festo DSNU catalogue p.15, ftp.festo.com/Public/PNEUMATIC/SOFTWARE_SERVICE/Documentation/2025/EN/DSNU_EN.PDF"
   },
   "rotary_drive": {
-    "value": "DSR-16-180: 180 deg, B3 78, H1 27, H3 56.5, L1 75.8, L2 29, L5 22.5, shaft 10",
+    "value": "DSR-16-180: 180 deg, B2 46, B3 78, H1 27, H2 20.5, H3 56.5, L1 75.8, L2 29, L5 22.5, shaft 10. Mounted foot up",
     "kind": "published",
     "confidence": "high",
-    "source": "Festo DSR catalogue 2008/10 p.9"
+    "source": "Festo DSR catalogue 2025/03 p.7-8, ftp.festo.com/Public/PNEUMATIC/SOFTWARE_SERVICE/Documentation/2025/EN/DSR_EN.PDF; foot up as seen in the line video at 71 s"
   },
   "valve_terminal": {
     "value": "CPV10, 3 valves: L1 60, L4 71, L5 52.8",
@@ -56,10 +56,10 @@
     "source": "Festo CPV catalogue 2026/06 p.48; photo measures the visible face as about 59 x 53"
   },
   "air_regulator": {
-    "value": "LFR-1/8-D-MINI: length 193, knob 31, body 39",
+    "value": "LFR-1/8-D-MINI: L1 192.9 plus 15 drain, knob 31, body 40, gauge 39 centred 69 below the top, depth 76. Side blocks 76 wide are from photos (the bare part is 64)",
     "kind": "published",
-    "confidence": "medium",
-    "source": "Festo part sheet 159634; which letter names which dimension was inferred"
+    "confidence": "high",
+    "source": "Festo LFR catalogue p.7, ftp.festo.com/Public/PNEUMATIC/SOFTWARE_SERVICE/Documentation/2025/EN/LFR_D_EN.PDF"
   },
   "plc": {
     "value": [

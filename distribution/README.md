@@ -7,6 +7,12 @@ A photo-matched 3D model of the Festo MPS distribution station. It is not an exa
     python build_model.py    # writes station1.raw.glb
     ./compress.sh            # writes station1.glb for the web (meshopt + WebP)
 
+## Parts as STEP files
+
+`parts/` holds the rotary drive, pusher cylinder and air regulator as STEP files that open in Inventor.
+`parts.py` draws them from Festo's published dimension tables, so the overall and mounting sizes are
+official. Small details such as grips and roundings are read off the drawings. They are not Festo CAD files.
+
 ## Viewing it
 
     ./preview.sh             # writes preview.html, one file that opens by double-clicking
