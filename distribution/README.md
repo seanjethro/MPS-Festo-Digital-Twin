@@ -22,6 +22,13 @@ the station is a guess, and only the outside size of the valve block is official
 `index.html` and `viewer.js` are the same page for use inside a site. They need `three@0.180`
 (newer versions no longer include the GTAO shading pass used here).
 
+## The working cycle
+
+`cycle.js` holds the whole cycle as plain numbers: which step, arm angle, pusher travel, workpiece position.
+S1 to S6 add up to 7.23 s, as measured in the thesis. The step names, the first swing and the timing inside
+each step were matched to the line video. "Pusher returns" as S4 is an assumption, because the video does
+not show it. A released workpiece fades out, because the testing station is not modelled.
+
 ## Model structure
 
 Moving parts are separate named nodes: `pusher`, `arm`, `cup` and `piece_red`, `piece_black`, `piece_silver`.

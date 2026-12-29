@@ -6,9 +6,11 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js'
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js'
 import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js'
+import { CYCLE, HEIGHT, poseAt, stepAt } from './cycle.js'
 
 const $ = id => document.getElementById(id)
 const VIEWS = { // camera position, target, in metres
+  Cycle: [[.17, .40, .70], [.065, .075, -.05]],
   Station: [[.80, .78, 1.52], [.02, -.13, .02]],
   Magazine: [[.21, .235, .33], [-.055, .075, -.05]],
   'Swivel arm': [[.3, .27, .2], [.055, .085, -.09]],
@@ -69,14 +71,19 @@ async function start() {
     o.castShadow = !m.transparent; o.receiveShadow = !m.transparent
     if (m.name === 'glass') { m.depthWrite = false; m.side = T.DoubleSide; m.envMapIntensity = 1.6; o.renderOrder = 2 }
   })
-  // one piece at the pick-up point, a stack in the tube
-  const station = node('station'), H = { red: 25, silver: 25, black: 22.5 }
-  let z = 36
-  for (const c of ['silver', 'red', 'silver', 'black', 'silver', 'red', 'black']) {
-    const p = node('piece_' + c).clone(); p.position.z = z; z += H[c]; station.add(p)
+  // a stack of workpieces in the tube
+  const station = node('station'), FILL = ['red', 'silver', 'black', 'red', 'silver', 'red', 'black']
+  for (const c of ['red', 'silver', 'black']) node('piece_' + c).visible = false
+  let stack = []
+  const fill = () => {
+    let z = 36
+    stack = FILL.map(c => {
+      const o = node('piece_' + c).clone()
+      o.visible = true; o.position.z = z; z += HEIGHT[c]; station.add(o)
+      return { o, h: HEIGHT[c] }
+    })
   }
-  node('piece_red').position.y = 19
-  node('piece_black').visible = node('piece_silver').visible = false
+  fill()
 
   const camera = new T.PerspectiveCamera(32, 1, .02, 12)
   const controls = new OrbitControls(camera, renderer.domElement)
@@ -110,7 +117,32 @@ async function start() {
     node('arm').rotation.set(0, a, 0); node('cup').rotation.set(0, -a, 0)
     node('pusher').position.y = pusherRest - +$('push').value; wake()
   }
-  $('arm').oninput = $('push').oninput = pose
+
+  // the working cycle: stack[0] is the workpiece being handled
+  let running = false, t = 0
+  const fade = (o, v) => o.traverse(m => {
+    if (!m.isMesh || (v === 1 && !m.userData.own)) return
+    if (!m.userData.own) { m.material = m.material.clone(); m.userData.own = true }
+    m.material.transparent = v < 1; m.material.opacity = v; m.castShadow = v > .5
+  })
+  const show = () => {
+    const p = poseAt(t, stack[0].h)
+    $('arm').value = p.arm; $('push').value = p.push; pose()
+    stack[0].o.position.set(p.piece.x, p.piece.y, p.piece.z); fade(stack[0].o, p.piece.opacity)
+    let z = 36 + stack[0].h - p.drop
+    for (const s of stack.slice(1)) { s.o.position.z = z; z += s.h }
+    $('step').textContent = stepAt(t).text
+  }
+  const next = () => {
+    const [{ o }] = stack.splice(0, 1)
+    station.remove(o); o.traverse(m => m.userData.own && m.material.dispose())
+    if (!stack.length) fill() // someone refills the empty magazine
+  }
+  const run = on => { running = on; $('run').textContent = on ? 'Pause' : 'Run'; wake() }
+  const advance = s => { t += s; while (t >= CYCLE) { t -= CYCLE; next() } show() }
+  $('run').onclick = () => run(!running)
+  // a slider takes over by hand; Run carries on from where the cycle was
+  $('arm').oninput = $('push').oninput = () => { run(false); $('step').textContent = 'Moved by hand'; pose() }
   const go = name => {
     const [p, t] = VIEWS[name], narrow = innerWidth < innerHeight ? 1.55 : 1
     controls.target.set(...t)
@@ -124,13 +156,17 @@ async function start() {
     b.type = 'button'; b.textContent = n; b.onclick = () => go(n)
     document.querySelector('.views').append(b)
   }
-  size(); pose(); go('Station')
+  size(); show(); go('Cycle')
+  run(!matchMedia('(prefers-reduced-motion: reduce)').matches)
   $('msg').hidden = true
+  const clock = new T.Clock()
   renderer.setAnimationLoop(() => {
+    const dt = Math.min(.1, clock.getDelta()) // no jump after the tab was in the background
+    if (running) advance(dt)
     controls.update()
     if (dirty > 0) { dirty--; composer.render() } // draws only when something moved
   })
-  window.station = { camera, controls, go, wake, info: renderer.info, ready: true }
+  window.station = { camera, controls, go, wake, run, advance, seek: v => { t = v; show() }, stack: () => stack.length, info: renderer.info, ready: true }
 }
 
 start().catch(e => { console.error(e); $('msg').hidden = false; $('msg').textContent = 'The 3D view could not start in this browser.' })
