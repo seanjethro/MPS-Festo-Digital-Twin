@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Distribution station</title>
+<style>
+:root{color-scheme:light;--ink:#1d2326;--soft:#59646a;--line:#b9c1c5;--bg:#d5dadd}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;overflow:hidden}
+canvas{display:block;touch-action:none}
+#msg{position:fixed;inset:0;display:grid;place-items:center;padding:16px;text-align:center}
+#msg[hidden]{display:none}
+#bar{position:fixed;left:16px;right:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;
+ background:#f3f5f6;border:1px solid var(--line);border-radius:6px;padding:10px 14px;width:fit-content;max-width:calc(100% - 32px)}
+.views{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:4px;padding:5px 11px;cursor:pointer}
+button:hover{border-color:var(--ink)}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+button:focus-visible,input:focus-visible{outline:2px solid #1678c8;outline-offset:2px}
+label{display:flex;gap:8px;align-items:center}
+input{width:110px;accent-color:#1678c8}
+p{position:fixed;top:16px;left:16px;margin:0;padding:4px 10px;background:#f3f5f6;border:1px solid var(--line);border-radius:4px;color:var(--soft);font-size:14px;max-width:calc(100% - 32px)}
+</style>
+</head>
+<body>
+<p>3D simulation based on photos and published sizes</p>
+<div id="msg" role="status">Loading the station</div>
+<div id="bar">
+ <div class="views" role="group" aria-label="View"></div>
+ <label>Arm <input id="arm" type="range" min="-90" max="90" value="-55"></label>
+ <label>Pusher <input id="push" type="range" min="0" max="80" value="0"></label>
+</div>
+<script type="module" src="./viewer.js"></script>
+</body>
+</html>

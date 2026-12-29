@@ -7,6 +7,15 @@ A photo-matched 3D model of the Festo MPS distribution station. It is not an exa
     python build_model.py    # writes station1.raw.glb
     ./compress.sh            # writes station1.glb for the web (meshopt + WebP)
 
+## Viewing it
+
+    ./preview.sh             # writes preview.html, one file that opens by double-clicking
+
+`index.html` and `viewer.js` are the same page for use inside a site. They need `three@0.180`
+(newer versions no longer include the GTAO shading pass used here).
+
+## Model structure
+
 Moving parts are separate named nodes: `pusher`, `arm`, `cup` and `piece_red`, `piece_black`, `piece_silver`.
 Units inside the station are mm: x right, y back, z up. A push moves `pusher` by -80 in y.
 Rotate `arm` about y (-90 is pickup) and give `cup` the opposite angle to keep it level.

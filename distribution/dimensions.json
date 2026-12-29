@@ -147,7 +147,7 @@
     "source": "public line video, frames at 9, 28 and 30.3 s"
   },
   "cable_ducts": {
-    "value": "30 wide, 40 high, y -127 and -326",
+    "value": "30 wide, 40 high, y -127 and -326, slots in the upper part at about 8 mm pitch",
     "kind": "estimated from photos",
     "confidence": "medium",
     "source": "photo"
@@ -196,5 +196,23 @@
     "kind": "estimated from photos",
     "confidence": "low",
     "source": "video frames at 30.3 and 72 s"
+  },
+  "surface_wear": {
+    "value": "generated brushing, stains and grain",
+    "kind": "assumed",
+    "confidence": "low",
+    "source": "styled after the photos, not copied from them"
+  },
+  "panel_layout": {
+    "value": "buttons, sockets and screws placed on the panel photo",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "textures/panel.png; how far each part stands out is assumed"
+  },
+  "valve_plugs": {
+    "value": "three clear yellow plugs on the front",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "public line video at 3 s; size assumed"
   }
 }
