@@ -8,14 +8,17 @@ import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js'
 import { CYCLE, HEIGHT, RELEASE, poseAt, stepAt } from './cycle.js'
 import { CHUTE, LINKS, chainAt, isGood, lengthFor, rejectAt, testAt } from './testing.js'
+import { CLAMP, tableAt } from './processing.js'
 
 const $ = id => document.getElementById(id)
 const VIEWS = { // camera position, target, in metres
-  Line: [[1.00, .56, .93], [.20, .12, .01]],
-  Overview: [[1.25, .85, 1.95], [.17, -.20, .02]],
+  Line: [[1.42, .72, 1.16], [.38, .055, .0]],
+  Overview: [[1.65, .95, 2.15], [.36, -.20, .02]],
   'Swivel arm': [[.17, .40, .70], [.065, .075, -.05]],
   Lift: [[.62, .36, .50], [.27, .14, .01]],
   Slides: [[.70, .42, .56], [.40, .09, .01]],
+  'Rotary table': [[1.05, .52, .46], [.71, .13, -.03]],
+  Drill: [[1.17, .37, .20], [.765, .185, -.13]],
   Magazine: [[.21, .235, .33], [-.055, .075, -.05]],
   Wiring: [[.24, .36, .60], [.20, .0, .235]],
   Panel: [[.02, .03, .86], [0, -.12, .36]],
@@ -55,7 +58,7 @@ async function start() {
   const key = new T.DirectionalLight(0xfff6ea, 2.1)
   key.position.set(-.75, 1.5, .95); key.castShadow = true
   key.shadow.mapSize.setScalar(phone ? 2048 : 4096)
-  Object.assign(key.shadow.camera, { left: -1.3, right: 1.5, top: 1, bottom: -1.8, near: .1, far: 5 })
+  Object.assign(key.shadow.camera, { left: -1.3, right: 1.9, top: 1, bottom: -1.8, near: .1, far: 5 })
   key.shadow.bias = -.0002; key.shadow.normalBias = .0012; key.shadow.radius = 5
   scene.add(key)
   const ground = new T.Mesh(new T.CircleGeometry(4, 48), new T.ShadowMaterial({ opacity: .28 }))
@@ -64,20 +67,23 @@ async function start() {
 
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder), files = window.STATION_FILES || {}
   const load = async n => (await loader.loadAsync(files[n] || `./${n}.glb`)).scene
-  const [model, second] = await Promise.all([load('station1'), load('testing')])
+  const [model, second, third] = await Promise.all(['station1', 'testing', 'processing'].map(load))
   scene.add(model)
   const node = n => model.getObjectByName(n)
   const station = node('station')
 
-  // Station 2: its own parts, in station 1's surfaces, plus copies of what both stations have.
+  // Stations 2 and 3: their own parts, in station 1's surfaces, plus copies of what the stations share.
   const surfaces = {}
   model.traverse(o => { if (o.isMesh) surfaces[o.material.name] = o.material })
-  second.traverse(o => { if (o.isMesh) o.material = surfaces[o.material.name] || o.material })
-  station.add(...second.getObjectByName('station').children)
-  for (const [name, x, y = 0, z = 0] of [['frame', 350], ['console', 350], ['plc', 350], ['regulator', 362, -12, -17], ['xma2', 311], ['valves', 417]]) {
+  for (const part of [second, third]) {
+    part.traverse(o => { if (o.isMesh) o.material = surfaces[o.material.name] || o.material })
+    station.add(...part.getObjectByName('station').children)
+  }
+  for (const [name, x, y = 0, z = 0] of [['frame', 350], ['console', 350], ['plc', 350], ['regulator', 362, -12, -17], ['xma2', 311], ['valves', 417],
+    ['frame', 700], ['console', 700], ['plc', 700], ['xma2', 648]]) {
     const copy = node(name).clone()
     copy.position.x += x; copy.position.y += y; copy.position.z += z
-    copy.traverse(o => { if (o.name.includes('photo_logo')) { o.position.x += 42; o.position.y += 51 } }) // the label sits further right here
+    copy.traverse(o => { if (o.name.includes('photo_logo')) { o.position.x += x < 700 ? 42 : 85; o.position.y += 51 } }) // the label sits further right here
     station.add(copy)
   }
   const link = node('chain_link'), chain = [link]
@@ -102,6 +108,8 @@ async function start() {
   const FILL = ['red', 'silver', 'black', 'red', 'silver', 'red', 'black']
   for (const c of ['red', 'silver', 'black']) node('piece_' + c).visible = false
   let stack = [], rejects = []
+  // the rotary table: `now` arrived last, `last` is the workpiece before it, `since` the time before this cycle
+  const table = { now: null, last: null, since: 0, turned: 0 }
   const fill = () => {
     let z = 36
     stack = FILL.map(c => {
@@ -111,10 +119,13 @@ async function start() {
     })
   }
   fill()
+  for (const [k, c] of [['now', 'silver'], ['last', 'red']]) { // the line is already working when the page opens
+    table[k] = node('piece_' + c).clone(); table[k].visible = true; station.add(table[k])
+  }
 
   const camera = new T.PerspectiveCamera(32, 1, .02, 12)
   const controls = new OrbitControls(camera, renderer.domElement)
-  Object.assign(controls, { enableDamping: true, dampingFactor: .09, minDistance: .12, maxDistance: 3.4, maxPolarAngle: 1.75 })
+  Object.assign(controls, { enableDamping: true, dampingFactor: .09, minDistance: .12, maxDistance: 6, maxPolarAngle: 1.75 })
   const composer = new EffectComposer(renderer, new T.WebGLRenderTarget(1, 1, { type: T.HalfFloatType, samples: 4 }))
   composer.addPass(new RenderPass(scene, camera))
   const ao = new GTAOPass(scene, camera, 1, 1)
@@ -138,7 +149,7 @@ async function start() {
     camera.aspect = w / h; camera.updateProjectionMatrix(); wake()
   }
   addEventListener('resize', size)
-  const pusherRest = node('pusher').position.y
+  const pusherRest = node('pusher').position.y, probeRest = node('probe').position.z, drillRest = node('drill').position.z
   const pose = () => {
     const a = T.MathUtils.degToRad(+$('arm').value)
     node('arm').rotation.set(0, a, 0); node('cup').rotation.set(0, -a, 0)
@@ -164,13 +175,26 @@ async function start() {
       for (const o of rejects) fade(o, Math.max(0, 1 - t))
       if (t >= 1) rejects.splice(0).forEach(drop)
     }
+    const s = tableAt(table.since + t), place = (o, p) => {
+      if (!o) return
+      o.position.set(p.x, p.y, p.z); o.rotation.y = T.MathUtils.degToRad(p.pitch)
+    }
+    place(table.now, s.now); place(table.last, s.last)
+    node('table').rotation.z = -T.MathUtils.degToRad(table.turned + s.turn)
+    node('probe').position.z = probeRest - s.probe; node('drill').position.z = drillRest - s.drill
+    node('spindle').rotation.z = T.MathUtils.degToRad(s.spin); node('ejector_arm').rotation.z = T.MathUtils.degToRad(s.lever)
+    node('clamp').position.set(-CLAMP[0] * s.grip, -CLAMP[1] * s.grip, 0)
     $('step').textContent = t < CYCLE ? stepAt(t).text : q.text
+    $('step3').textContent = 'Processing: ' + s.text
   }
   const drop = o => { station.remove(o); o.traverse(m => m.userData.own && m.material.dispose()) }
   const next = () => {
     const [{ o, h }] = stack.splice(0, 1)
-    if (isGood(h)) drop(o)
-    else {
+    table.since += RELEASE + lengthFor(h)
+    if (isGood(h)) { // it is on the rotary table now
+      if (table.last) drop(table.last)
+      Object.assign(table, { last: table.now, now: o, since: 0, turned: (table.turned + 120) % 360 })
+    } else {
       const p = rejectAt(rejects.length); rejects.push(o)
       o.position.set(p.x, p.y, p.z)
     }
@@ -182,7 +206,7 @@ async function start() {
   // a slider takes over by hand; Run carries on from where the cycle was
   $('arm').oninput = $('push').oninput = $('lift').oninput = () => { run(false); $('step').textContent = 'Moved by hand'; pose() }
   const go = name => {
-    const [p, t] = VIEWS[name], narrow = innerWidth < innerHeight ? 1.55 : 1
+    const [p, t] = VIEWS[name], narrow = innerWidth >= innerHeight ? 1 : name === 'Line' || name === 'Overview' ? 2.2 : 1.55
     controls.target.set(...t)
     camera.position.set(...p).sub(controls.target).multiplyScalar(narrow).add(controls.target)
     controls.update()
@@ -204,7 +228,7 @@ async function start() {
     controls.update()
     if (dirty > 0) { dirty--; composer.render() } // draws only when something moved
   })
-  window.station = { camera, controls, go, wake, run, advance, seek: v => { t = v; show() }, stack: () => stack.length, rejects: () => rejects.length, now: () => t, length: () => RELEASE + lengthFor(stack[0].h), info: renderer.info, ready: true }
+  window.station = { camera, controls, go, wake, run, advance, seek: v => { t = v; show() }, stack: () => stack.length, rejects: () => rejects.length, table: () => tableAt(table.since + t), now: () => t, length: () => RELEASE + lengthFor(stack[0].h), info: renderer.info, ready: true }
 }
 
 start().catch(e => { console.error(e); $('msg').hidden = false; $('msg').textContent = 'The 3D view could not start in this browser.' })

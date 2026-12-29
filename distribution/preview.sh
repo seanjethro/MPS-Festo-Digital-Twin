@@ -6,7 +6,7 @@ ESBUILD="${ESBUILD:-npx --yes esbuild}"
 $ESBUILD viewer.js --bundle --minify --format=esm --outfile=viewer.min.js --log-level=error
 python3 - <<'P'
 import base64, json, pathlib
-files = {n: "data:model/gltf-binary;base64," + base64.b64encode(pathlib.Path(n + ".glb").read_bytes()).decode() for n in ("station1", "testing")}
+files = {n: "data:model/gltf-binary;base64," + base64.b64encode(pathlib.Path(n + ".glb").read_bytes()).decode() for n in ("station1", "testing", "processing")}
 js = pathlib.Path("viewer.min.js").read_text().replace("</script", "<\\/script")
 page = pathlib.Path("index.html").read_text()
 tag = '<script type="module" src="./viewer.js"></script>'

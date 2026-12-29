@@ -264,10 +264,10 @@
     "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error; the rest height is set so that it touches both workpiece heights"
   },
   "testing_air_slide": {
-    "value": "230 x 60 x 27, floor z 141 at x 312, slope 6.5 deg",
+    "value": "225 x 60 x 27, floor z 141 at x 312, slope 5.5 deg",
     "kind": "estimated from photos",
     "confidence": "medium",
-    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error"
+    "source": "five line video frames (50, 72, 78, 94 and 246 s) matched to the known sizes of the distribution station; expect 5 to 10 mm of error; slope and end corrected where it meets the rotary table"
   },
   "testing_slide_post": {
     "value": "35 square, 166 high, centre x 441, y -30.5",
@@ -329,5 +329,101 @@
     "kind": "assumed",
     "confidence": "medium",
     "source": "the video shows black 22.5 mm pieces rejected and red and silver 25 mm pieces passed"
+  },
+  "workpiece_inside": {
+    "value": "open ring 24.8/19.8 in the middle, three tabs under the rim, silver one black inside",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "line video at 158.4, 175.7, 200.9 and 217.4 s; the depth of the middle hole (6) is the height the suction cup reaches"
+  },
+  "processing_rotary_table": {
+    "value": "344 across the arms, centre x 708 y 20, top z 126, arms 76 wide, 11 thick",
+    "kind": "estimated from photos",
+    "confidence": "high",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error. The plate was flattened to a top view from four sides and the holes coincide within 2 to 3 mm"
+  },
+  "processing_pockets": {
+    "value": "six, 40.8 wide, 7 deep, centre 154 from the middle, 21 mm hole",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error"
+  },
+  "processing_hole_check": {
+    "value": "post x 584 y 188, 230 high; probe over the pocket at 120 deg, tip z 148",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error"
+  },
+  "processing_drill": {
+    "value": "over the pocket at 60 deg, upright 355 high, tool tip z 187 raised, travel 49; travel follows from the workpiece",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error"
+  },
+  "processing_clamp": {
+    "value": "post x 850 y 192, 230 high; bumper z 134",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error"
+  },
+  "processing_ejector": {
+    "value": "turning magnet x 854 y -78, lever 92 long",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error. Lever length and sweep are chosen so it meets the workpiece"
+  },
+  "processing_motor": {
+    "value": "61 mm across, axis z 44",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error"
+  },
+  "processing_under_table_switches": {
+    "value": "below the pockets at 180 and 60 deg and at the small hole at 240 deg",
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error"
+  },
+  "processing_terminals_and_relays": {
+    "value": "12 terminals and 5 relays, x 668 to 851",
+    "kind": "estimated from photos",
+    "confidence": "low",
+    "source": "six line video frames (101.8, 175.7, 182, 191.5, 200.9 and 234.5 s) solved together with the known sizes of the first two stations; expect 5 to 10 mm of error"
+  },
+  "processing_panel_and_terminal": {
+    "value": "copied from the distribution station",
+    "kind": "assumed",
+    "confidence": "low",
+    "source": "the panel is not seen clearly"
+  },
+  "processing_carton": {
+    "value": "260 x 260, rim z -130, standing on the floor",
+    "kind": "assumed",
+    "confidence": "low",
+    "source": "a carton stands there at 195 to 201 s; its height and the rest of its shape are assumed"
+  },
+  "processing_step_times_s": {
+    "value": {
+      "turn of 60 deg": 1.2,
+      "drill down": 0.4,
+      "drill up": 0.4,
+      "turn end to drill": 1.9,
+      "turn end to ejector": 0.2
+    },
+    "kind": "estimated from photos",
+    "confidence": "medium",
+    "source": "line video at 193.6 to 201.6 s and 215.0 to 218.3 s"
+  },
+  "processing_second_turn": {
+    "value": "8.2 s after a workpiece arrives",
+    "kind": "assumed",
+    "confidence": "low",
+    "source": "about 14.8 s in the video, where workpieces arrive 21 s apart; shortened to fit this 14.6 s cycle"
+  },
+  "processing_probe_motion": {
+    "value": "down 10 mm, .5 s",
+    "kind": "assumed",
+    "confidence": "low",
+    "source": "the check is not seen moving in the video"
   }
 }

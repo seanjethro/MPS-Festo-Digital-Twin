@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Distribution and testing stations</title>
+<title>Distribution, testing and processing stations</title>
 <style>
 :root{color-scheme:light;--ink:#1d2326;--soft:#59646a;--line:#b9c1c5;--bg:#d5dadd}
 *{box-sizing:border-box}
@@ -20,13 +20,14 @@ button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#f
 button:focus-visible,input:focus-visible{outline:2px solid #1678c8;outline-offset:2px}
 label{display:flex;gap:8px;align-items:center}
 #run{min-width:5.2em;background:#1678c8;border-color:#1678c8;color:#fff}
-#step{min-width:15.5em}
+.now{display:grid;min-width:18em;line-height:1.3}
+#step3{color:var(--soft);font-size:14px}
 input{width:110px;accent-color:#1678c8}
 p{position:fixed;top:16px;left:16px;margin:0;padding:4px 10px;background:#f3f5f6;border:1px solid var(--line);border-radius:4px;color:var(--soft);font-size:14px;max-width:calc(100% - 32px)}
 @media(max-width:700px){
  #bar{gap:8px 12px;padding:10px}
  button{padding:5px 9px}
- #step{min-width:0;flex:1 1 60%}
+ .now{min-width:0;flex:1 1 60%}
  label{flex:1 1 28%;flex-direction:column;align-items:flex-start;gap:2px}
  input{width:100%}
 }
@@ -38,7 +39,7 @@ p{position:fixed;top:16px;left:16px;margin:0;padding:4px 10px;background:#f3f5f6
 <div id="bar">
  <div class="views" role="group" aria-label="View"></div>
  <button id="run" type="button">Run</button>
- <span id="step"></span>
+ <span class="now"><span id="step"></span><span id="step3"></span></span>
  <label>Arm <input id="arm" type="range" min="-90" max="90" step="any" value="-90"></label>
  <label>Pusher <input id="push" type="range" min="0" max="80" step="any" value="0"></label>
  <label>Lift <input id="lift" type="range" min="0" max="91" step="any" value="0"></label>

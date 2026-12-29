@@ -112,7 +112,7 @@ def tilted(s, angle, z):
     return b.Location((312, 0, z)) * s.rotate(b.Axis.Y, angle)
 
 
-A, L = 6.5, 230
+A, L = 5.5, 225                                     # ends at the edge of station 3's rotary table
 rail = box(0, L, -10, 50, -18, 9)
 rail -= box(-1, L + 1, -2, 42, 0, 20)
 for y in (-10, 50):

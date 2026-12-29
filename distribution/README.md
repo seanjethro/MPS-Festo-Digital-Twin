@@ -1,15 +1,16 @@
-# Distribution and testing stations
+# Distribution, testing and processing stations
 
-A photo-matched 3D model of the first two stations of the Festo MPS line. It is not an exact digital twin.
+A photo-matched 3D model of the first three stations of the Festo MPS line. It is not an exact digital twin.
 `dimensions.json` lists the source and confidence of every size.
 
     pip install build123d trimesh pillow
     python build_model.py    # distribution station: station1.raw.glb
     python build_testing.py  # testing station: testing.raw.glb
-    ./compress.sh            # writes station1.glb and testing.glb for the web (meshopt + WebP)
+    python build_processing.py  # processing station: processing.raw.glb
+    ./compress.sh            # writes the three .glb files for the web (meshopt + WebP)
 
-`kit.py` holds the materials and drawing helpers both use. `testing.glb` only contains what the testing station
-has extra: the page copies the table, trolley, panel, regulator, terminal and valves from `station1.glb`.
+`kit.py` holds the materials and drawing helpers they share. `testing.glb` and `processing.glb` only contain what
+those stations have extra: the page copies the table, trolley, panel, regulator, terminal and valves from `station1.glb`.
 
 ## Parts as STEP files
 
@@ -35,13 +36,18 @@ not show it.
 
 `testing.js` takes over when the arm lets go. The lift goes up and the height is measured. A 25 mm workpiece is
 pushed onto the air slide. A black 22.5 mm one goes back down and onto the reject slide, which holds five and is
-then emptied. Times come from the line video. A good workpiece fades out at the end of the slide, because the
-third station is not modelled. Station 1 waits until the lift is down, which is an assumption.
+then emptied. Times come from the line video. Station 1 waits until the lift is down, which is an assumption.
+
+`processing.js` runs the rotary table. It turns twice for every workpiece: from the slide to the hole check, then to
+the drill, where a clamp holds it. The next arrival turns it to the exit, where a lever kicks it into a carton, as in the
+video. Turning, drilling and ejecting times come from the video. The moment of the second turn and the movement of
+the probe are assumptions.
 
 ## Model structure
 
 Moving parts are separate named nodes: `pusher`, `arm`, `cup` and `piece_red`, `piece_black`, `piece_silver`.
 In `testing.glb`: `lift` (z, 91), `ejector` inside it (x, 82), `gauge` (z) and one `chain_link`, laid 15 times by `testing.js`.
+In `processing.glb`: `table` and `ejector_arm` (turn about z), `probe` and `drill` (z), `spindle` inside the drill, `clamp`.
 Units inside the station are mm: x right, y back, z up. A push moves `pusher` by -80 in y.
 Rotate `arm` about y (-90 is pickup) and give `cup` the opposite angle to keep it level.
 No manufacturer CAD is included. Wires and tubing are left out on purpose.

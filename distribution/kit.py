@@ -1,4 +1,4 @@
-"""Materials and drawing helpers shared by build_model.py and build_testing.py. Units are mm."""
+"""Materials and drawing helpers shared by the three build scripts. Units are mm."""
 import math
 import sys
 from pathlib import Path
@@ -61,7 +61,7 @@ M = {
     "rail": mat("rail", (186, 172, 124), 0.6, 0.45),
     "blue": mat("blue", (16, 120, 200), 0.0, 0.38),
     "red": mat("red", (204, 28, 32), 0.0, 0.36),
-    "silver": mat("silver", (205, 208, 212), 0.85, 0.3),
+    "silver": mat("silver", (234, 235, 237), 0.9, 0.18),
     "piece_black": mat("piece_black", (30, 31, 34), 0.0, 0.4),
     "green": mat("green", (52, 142, 66), 0.0, 0.55),
     "sensor": mat("sensor", (196, 199, 201), 0.1, 0.5),
@@ -72,6 +72,13 @@ M = {
     "lamp": mat("lamp", (128, 121, 113), 0.0, 0.5),
     "red_matt": mat("red_matt", (190, 30, 34), 0.0, 0.5),
     "bezel": mat("bezel", (78, 78, 80), 0.35, 0.36),
+    "navy": mat("navy", (36, 47, 74), 0.0, 0.45),
+    "gunmetal": mat("gunmetal", (136, 133, 128), 0.45, 0.5),
+    "table": mat("table", (214, 211, 206), 0.5, 0.33),
+    "bracket": mat("bracket", (172, 156, 142), 0.4, 0.5),
+    "bronze": mat("bronze", (182, 92, 58), 0.0, 0.5),
+    "rubber": mat("rubber", (186, 182, 174), 0.0, 0.7),
+    "kraft": mat("kraft", (148, 112, 84), 0.0, 0.85),
     "glass": mat("glass", (214, 228, 224), 0.0, 0.34, 0.2),
 }
 
@@ -105,6 +112,8 @@ wear("zinc", .94 + .022 * blotch + .008 * grain - .07 * spots, .74 + .06 * blotc
 wear("plastic", .90 + .05 * grain + .04 * blotch, .76 + .05 * grain + .06 * blotch, 90)
 wear("cream", .965 + .003 * blotch + .008 * grain - .03 * np.clip(stain - 2, 0, 1), .8 + .02 * blotch, 260)
 wear("duct", .965 + .012 * blotch + .010 * grain, .8 + .05 * blotch, 200)
+
+wear("table", .965 + .014 * blotch + .006 * brushed, .74 + .07 * blotch + .02 * brushed, 340)
 
 
 def box_uv(V, N, tile):
@@ -215,7 +224,7 @@ def bolt(p, parent, axis=(0, 0, 1), d=8.5, h=5):
 def export(name, shared=False):
     """shared: leave the wear pictures out, because the page takes them from station1.glb."""
     if shared:
-        for m in M.values():
+        for m in (v for k, v in M.items() if k != "table"):   # only station 3 has this surface
             m.baseColorTexture = m.metallicRoughnessTexture = None
     flush()
     out = HERE / f"{name}.raw.glb"                  # compress.sh turns this into {name}.glb

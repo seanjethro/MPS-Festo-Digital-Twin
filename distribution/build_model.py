@@ -376,11 +376,15 @@ def piece(kind, material):
     h = PIECE_H[kind]
     name = f"piece_{kind}"
     group(name, at=(MAG_X, STACK_Y, FLOOR))
-    s = cyl(PIECE_D - .4, (0, 0, 0), (0, 0, 1), h, 1)
-    s -= cyl(32, (0, 0, h - 15), (0, 0, 1), 30) - cyl(21, (0, 0, 0), (0, 0, 1), h - BOSS)
-    for i in range(3):
-        s += box(9.5, 17, -1.2, 1.2, h - 15, h - BOSS).rotate(b.Axis.Z, 120 * i + 30)
+    ring = lambda outer, inner, z0, z1: cyl(outer, (0, 0, z0), (0, 0, 1), z1 - z0, .4) - cyl(inner, (0, 0, z0 - 1), (0, 0, 1), z1 - z0 + 2)
+    s = ring(PIECE_D - .4, 34, 0, h)
+    for i in range(3):                              # small tabs under the rim
+        s += (box(14.6, 17.6, -3.2, 3.2, h - 4, h - .4) & cyl(35, (0, 0, 0), (0, 0, 1), h)).rotate(b.Axis.Z, 120 * i + 30)
+    core = cyl(33.8, (0, 0, .2), (0, 0, 1), h - 15) + cyl(24.6, (0, 0, 1), (0, 0, 1), h - 3) - cyl(19.6, (0, 0, h - BOSS), (0, 0, 1), 30)
+    core += ring(34.2, 32, 1, h - 1.2)
+    s += ring(24.8, 19.8, h - 2.2, h - .8)
     add(s, material, name)
+    add(core, "piece_black" if kind == "silver" else material, name)   # the silver one is black inside
 
 
 piece("red", "red")
